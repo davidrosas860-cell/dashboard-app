@@ -4,6 +4,7 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
+    "setup": "node setup.js",
     "build": "",
     "start": "node server.js"
   },
