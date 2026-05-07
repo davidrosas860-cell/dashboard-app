@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Estético - HERRAMIENTAS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Barra Superior Tipo Glassmorphism -->
+        <nav class="glass-nav">
+            <div class="nav-brand">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">HERRAMIENTAS</span>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" data-view="home" class="active">Home</a></li>
+                <li><a href="#" data-view="categorias">Categorías</a></li>
+                <li><a href="#" data-view="productos">Productos</a></li>
+                <li><a href="#" data-view="clientes">Clientes</a></li>
+                <li><a href="#" data-view="pedidos">Pedidos</a></li>
+            </ul>
+
+            <div class="nav-profile">
+                <div class="user-info">
+                    <span class="greeting">Bienvenido,</span>
+                    <span class="email" id="userEmail">Cargando...</span>
+                </div>
+                <div class="avatar" id="userAvatar">A</div>
+                <button id="logoutBtn" class="btn-logout">Salir</button>
+            </div>
+        </nav>
+
+        <!-- Contenido Dinámico Principal -->
+        <main class="main-content" id="mainContent">
+            <!-- Las vistas se insertan aquí mediante JS -->
+        </main>
+    </div>
+
+    <script type="module" src="./src/dashboard.js"></script>
+</body>
+</html>
